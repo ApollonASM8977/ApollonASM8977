@@ -4,7 +4,7 @@ Généré le 2026-12-01 par `security-kit/security_report.py` depuis GitHub (`Ap
 
 | Contrôle | État |
 |---|---|
-| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 0 dépendance(s) vulnérable(s), 2 constat(s) de code (success, `stg` `24b8e96`, le 2026-12-01) : https://github.com/ApollonASM8977/ApollonASM8977/actions/runs/46727587157 |
+| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 0 dépendance(s) vulnérable(s), 0 constat(s) de code (success, `stg` `e4008fb`, le 2026-12-01) : https://github.com/ApollonASM8977/ApollonASM8977/actions/runs/46732860631 |
 | Alertes Dependabot | 0 ouverte(s) |
 | Alertes CodeQL (code scanning) | 0 ouverte(s) |
 | Alertes secret scanning de GitHub | 0 ouverte(s) |
