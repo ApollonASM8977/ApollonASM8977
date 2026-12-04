@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=680&lines=M.S.+Cybersecurity+Graduate+%F0%9F%8E%93+%E2%80%94+Montclair+State+University;Full-Stack+Developer+%F0%9F%92%BB;Security+%26+Cryptography+Enthusiast+%F0%9F%94%90;TryHackMe+WIZARD+%E2%80%94+Top+4%25+Worldwide+%F0%9F%A7%99;CTF+Player+%7C+Ethical+Hacker+%F0%9F%95%B5%EF%B8%8F;Always+Learning%2C+Always+Building+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=680&lines=Junior+Cybersecurity+%26+GRC+Analyst+%F0%9F%9B%A1%EF%B8%8F;IT+Audit+%C2%B7+Risk+%C2%B7+Compliance+%F0%9F%93%8B;M.S.+Cybersecurity+%E2%80%94+Montclair+State+University+%F0%9F%8E%93;Security+tooling+%C2%B7+Python+%C2%B7+SQL+%F0%9F%90%8D;TryHackMe+WIZARD+%E2%80%94+Top+4%25+%F0%9F%8F%86)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,16 +18,22 @@
 class AboubacarSidickMeite:
     name        = "Aboubacar Sidick Meite"
     alias       = "ApollonASM8977"
-    location    = "Montclair, New Jersey, USA 🇺🇸 | Ivoirien 🇨🇮"
+    role        = "Junior Cybersecurity & GRC Analyst — IT audit, security testing, automation"
+    location    = "Abidjan, Côte d'Ivoire 🇨🇮 | open to West Africa & remote"
 
     education   = {
         "master"  : "M.S. Cybersecurity — Montclair State University (May 2026) 🎓",
         "bachelor": "B.S. Computer Science — IUGB Grand Bassam",
     }
 
-    experience  = "IT & Network Security — Sanlam Alliance, Abidjan 🇨🇮"
+    experience  = [
+        "Data Engineering Intern — SUNU Re, Abidjan (Jun 2026 – present): multi-country accounting data pipeline, Python · PostgreSQL · Power BI",
+        "IT Support & Network Security Intern — Sanlam Alliance, Abidjan (Jul 2023 – Mar 2024): FortiGate · Cisco · Centreon · GLPI",
+        "Co-founder — Zephyr Pulse: accounts & deployment architecture (GitHub, Cloudflare, Supabase, Vercel)",
+    ]
 
     interests   = [
+        "GRC, IT Audit & Compliance (ISO/IEC 27001) 📋",
         "Cryptography & Information Security 🔐",
         "Ethical Hacking & CTF Challenges 🕵️",
         "Network Security & Vulnerability Assessment 🌐",
@@ -38,9 +44,24 @@ class AboubacarSidickMeite:
 
     languages   = ["Français 🇫🇷 (C2 — natif)", "English 🇬🇧 (B2 — professionnel)"]
     hobbies     = ["Chess ♟️", "Martial Arts 🥋", "Music 🎵", "Programming 💻"]
-    available   = "Open to work from any location"
+    available   = "Open to junior cybersecurity, GRC & IT audit roles — Abidjan, West Africa or remote"
     motto       = "Code with purpose. Build with passion. Hack with ethics."
 ```
+
+---
+
+## 🧭 Focus: GRC & IT Audit
+
+<div align="center">
+
+| | |
+|:--|:--|
+| 📋 **Governance & risk** | risk analysis, control testing, evidence an auditor can follow — ISO/IEC 27001 next |
+| 🛡️ **Security testing** | authorized engagements only: NDA, signed authorization, rules of engagement, OWASP WSTG test plan, risk-rated report, retest, data destruction |
+| ⚙️ **Security automation** | [security-kit](https://github.com/ApollonASM8977/security-kit): gitleaks, OSV-Scanner and Semgrep on every one of my repositories, plus a local scanner for projects, live sites and mobile apps |
+| 🌐 **Portfolio** | [apollon-portfolio.vercel.app](https://apollon-portfolio.vercel.app) — 13 CTF challenges, an audit page that reads the site's own security headers live |
+
+</div>
 
 ---
 
@@ -76,12 +97,16 @@ class AboubacarSidickMeite:
 
 | Certification | Issuer | Status |
 |:-------------|:------:|:------:|
-| **Certified in Cybersecurity (CC)** — 5 domains | (ISC)² | ✅ Obtained |
+| **Fortinet Certified Associate (FCA) — Cybersecurity** | Fortinet | ✅ Valid to 2028 |
+| **Cybersecurity** | IBM SkillsBuild | ✅ 2026 |
+| **Introduction to Cybersecurity** | Cisco | ✅ 2026 |
 | **Certified Secure Computer User (CSCU)** — N° ECC5764213098 | EC-Council | ✅ Obtained |
 | **NSE 2 Network Security Associate** — N° RUByjTECd8 | Fortinet | ✅ Obtained |
 | **Introduction to Cyber Security** | TryHackMe | ✅ Aug 2024 |
 | **Pre Security Path** | TryHackMe | ✅ Sep 2024 |
-| **CompTIA Security+ & Network+** | CompTIA | 🔄 In progress (2026) |
+| **Certified in Cybersecurity (CC)** | ISC2 | 🎯 Candidate |
+| **CompTIA Security+** | CompTIA | 🔄 Preparing |
+| **ISO/IEC 27001 Foundation** | — | 📋 Planned |
 
 </div>
 
@@ -177,7 +202,8 @@ class AboubacarSidickMeite:
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [🧑‍💻 HackerPortfolio](https://github.com/ApollonASM8977/HackerPortfolio) | Cybersecurity portfolio with CTF challenges, writeups, live terminal | React · TypeScript · Vite |
+| [🛡️ security-kit](https://github.com/ApollonASM8977/security-kit) | Shared security checks for all my repositories: gitleaks, OSV-Scanner, Semgrep, local scanner, plain-language reports | Python · GitHub Actions |
+| [🧑‍💻 HackerPortfolio](https://github.com/ApollonASM8977/HackerPortfolio) | Cybersecurity portfolio (FR/EN): 13 CTF challenges, writeups, live terminal, audit & firewall page | React · TypeScript · Vite |
 | [🔐 CipherLab](https://github.com/ApollonASM8977/CipherLab) | Complete cipher toolkit — AES, RSA, DES, Caesar, Vigenère, Base64 | Python · React · FastAPI |
 | [🔏 PolySubCipher](https://github.com/ApollonASM8977/PolySubCipher) | Polyalphabetic substitution cipher with step-by-step trace | Python · React · FastAPI |
 | [🔢 CryptoMath](https://github.com/ApollonASM8977/CryptoMath) | RSA, Diffie-Hellman, prime algorithms, modular arithmetic | Pure Python |
